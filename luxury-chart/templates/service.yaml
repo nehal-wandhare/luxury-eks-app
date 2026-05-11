@@ -4,6 +4,9 @@ metadata:
   name: {{ include "luxury-chart.fullname" . }}
   labels:
     {{- include "luxury-chart.labels" . | nindent 4 }}
+
+  annotations:
+    service.beta.kubernetes.io/aws-load-balancer-scheme: internet-facing
 spec:
   type: {{ .Values.service.type }}
   ports:
