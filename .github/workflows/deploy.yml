@@ -22,7 +22,7 @@ jobs:
         password: ${{ secrets.DOCKER_PASSWORD }}
 
     - name: Build Image
-      run: docker build -t luxury-app .
+      run: docker build -t luxury-app ./frontend
 
     - name: Tag Image
       run: |
